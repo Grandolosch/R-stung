@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800">
+<defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#151d22"/><stop offset="1" stop-color="#403025"/></linearGradient><radialGradient id="fire"><stop stop-color="#ffdb8b"/><stop offset=".3" stop-color="#e87730"/><stop offset="1" stop-color="#77341d" stop-opacity="0"/></radialGradient><pattern id="brick" width="200" height="100" patternUnits="userSpaceOnUse"><path d="M0 0H200M0 100H200M100 0V50M0 50H200M0 50V100M200 50V100" fill="none" stroke="#827363" stroke-opacity=".15" stroke-width="4"/></pattern><linearGradient id="steel" x2="1" y2="1"><stop stop-color="#adaba0"/><stop offset=".45" stop-color="#55616a"/><stop offset="1" stop-color="#253039"/></linearGradient></defs>
+<path fill="url(#wall)" d="M0 0h1600v800H0z"/><path fill="url(#brick)" d="M0 0h1600v800H0z"/>
+<path d="M0 120h1600M100 0v800M1470 0v800" stroke="#171615" stroke-width="50"/><path d="M0 95h1600" stroke="#816c4e" stroke-opacity=".4" stroke-width="4"/>
+<path d="M1050 640V390q0-180 200-180t200 180v250" fill="#332a25" stroke="#6b5746" stroke-width="32"/><path d="M1110 640V410q0-140 140-140t140 140v230" fill="#13191c"/><ellipse cx="1250" cy="530" rx="300" ry="260" fill="url(#fire)"/><path d="M1160 610q30-90 15-140 90 45 65-130 100 70 65 170 65-45 65-85 60 100-10 185" fill="#e57b31"/><path d="M1200 615q-20-65 30-125 5 70 30 40 30-60 45 20l15 65" fill="#ffcf75"/>
+<path d="M1020 650h470v35h-470z" fill="#211d1a"/>
+<path d="M210 630h770v40H210zM240 670v130M920 670v130" fill="#47352a" stroke="#211c18" stroke-width="25"/><path d="M240 622h700" stroke="#b38b55" stroke-opacity=".5" stroke-width="4"/>
+<path d="M520 610h270l35-55h95l-65-25H470l-75 40h140l25 40-30 25h245l-35-25" fill="url(#steel)" stroke="#152027" stroke-width="6"/>
+<path d="M650 548l40-110" stroke="#90704b" stroke-width="17"/><path d="M640 440l76 22 15-40-77-23z" fill="url(#steel)"/>
+<path d="M230 210h560" stroke="#95836a" stroke-width="12"/><g fill="none" stroke="#6e7b7c" stroke-width="9"><path d="M300 210v75l-25 100m25-100 25 100M400 210v120h35M490 210v135m-20-5h40M610 210v100l-25 70m25-70 25 70M730 210v140"/></g>
+<path d="M850 180q45 25 90 0l35 90-30 55-10 140h-80l-10-140-30-55z" fill="url(#steel)" stroke="#b6aa86" stroke-width="3"/><path d="M855 320h80M860 335h70M895 195v250" fill="none" stroke="#26343b" stroke-width="4"/>
+<g fill="#f3b85d" opacity=".8"><circle cx="1170" cy="370" r="3"/><circle cx="1310" cy="310" r="2"/><circle cx="1380" cy="430" r="3"/><circle cx="1200" cy="260" r="2"/></g>
+</svg>
